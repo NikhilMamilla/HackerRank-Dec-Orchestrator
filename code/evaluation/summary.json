@@ -1,0 +1,296 @@
+{
+ "cases": 500,
+ "verdicts": {
+  "PASS": 326,
+  "WARN": 170,
+  "FAIL": 4
+ },
+ "verified_by_severity": {
+  "minor": 5,
+  "major": 4
+ },
+ "uncertain": 4,
+ "alloc_quality": {
+  "optimal": 500
+ },
+ "coverage": {
+  "contract.json": {
+   "pass": 500
+  },
+  "contract.fields": {
+   "pass": 500
+  },
+  "alloc.whole_dollars": {
+   "pass": 500
+  },
+  "alloc.reconcile": {
+   "pass": 500
+  },
+  "alloc.identifiers": {
+   "pass": 500
+  },
+  "alloc.eligibility": {
+   "pass": 500
+  },
+  "alloc.fundable": {
+   "pass": 500
+  },
+  "alloc.blocks": {
+   "not_applicable": 480,
+   "pass": 20
+  },
+  "alloc.caps": {
+   "pass": 500
+  },
+  "alloc.shared_caps": {
+   "not_applicable": 482,
+   "pass": 18
+  },
+  "alloc.optimality": {
+   "pass": 500
+  },
+  "metrics.identifiers": {
+   "pass": 500
+  },
+  "metrics.listed": {
+   "pass": 500
+  },
+  "metrics.primary": {
+   "pass": 500
+  },
+  "metrics.secondary": {
+   "pass": 500
+  },
+  "metrics.threshold": {
+   "pass": 500
+  },
+  "evidence.exists": {
+   "pass": 500
+  },
+  "evidence.temporal": {
+   "pass": 500
+  },
+  "evidence.ownership": {
+   "pass": 500
+  },
+  "evidence.unique": {
+   "pass": 500
+  },
+  "evidence.relevance": {
+   "pass": 500
+  },
+  "trace.evidence_retrieved": {
+   "pass": 500
+  },
+  "comparison.identifiers": {
+   "not_applicable": 404,
+   "pass": 96
+  },
+  "comparison.arms": {
+   "not_applicable": 404,
+   "pass": 96
+  },
+  "comparison.finding_numbers": {
+   "not_applicable": 404,
+   "pass": 96
+  },
+  "comparison.temporal": {
+   "not_applicable": 404,
+   "pass": 96
+  },
+  "instruction.comparison_review": {
+   "not_applicable": 446,
+   "pass": 54
+  },
+  "instruction.condition": {
+   "not_applicable": 480,
+   "pass": 20
+  },
+  "instruction.test": {
+   "not_applicable": 325,
+   "not_evaluated": 112,
+   "pass": 43
+  },
+  "experiment.design": {
+   "not_applicable": 367,
+   "pass": 129,
+   "fail": 4
+  },
+  "experiment.decision_rule": {
+   "not_applicable": 367,
+   "pass": 133
+  },
+  "experiment.cost": {
+   "not_applicable": 483,
+   "not_evaluated": 3,
+   "pass": 14
+  },
+  "experiment.available": {
+   "not_applicable": 483,
+   "not_evaluated": 3,
+   "pass": 14
+  },
+  "experiment.fits_budget": {
+   "not_applicable": 483,
+   "not_evaluated": 3,
+   "pass": 14
+  },
+  "experiment.fits_deadline": {
+   "not_applicable": 402,
+   "pass": 4,
+   "not_evaluated": 94
+  },
+  "creative.identity": {
+   "not_applicable": 339,
+   "pass": 161
+  },
+  "creative.evidence": {
+   "not_applicable": 339,
+   "pass": 161
+  },
+  "creative.reference": {
+   "not_applicable": 339,
+   "pass": 161
+  },
+  "creative.grounding": {
+   "not_applicable": 345,
+   "pass": 153,
+   "fail": 2
+  },
+  "creative.timestamp": {
+   "not_applicable": 491,
+   "pass": 9
+  },
+  "creative.inspected": {
+   "not_applicable": 491,
+   "pass": 9
+  },
+  "instruction.creative_citation": {
+   "not_applicable": 451,
+   "pass": 48,
+   "fail": 1
+  },
+  "comparison.peer_benchmark": {
+   "not_applicable": 443,
+   "not_evaluated": 38,
+   "pass": 19
+  },
+  "rationale.numbers": {
+   "pass": 496,
+   "uncertain": 3,
+   "fail": 1
+  },
+  "rationale.identifiers": {
+   "pass": 500
+  },
+  "rationale.unallocated": {
+   "pass": 500
+  },
+  "rationale.consistency": {
+   "pass": 500
+  },
+  "trace.status": {
+   "pass": 500
+  },
+  "trace.stages": {
+   "pass": 500
+  },
+  "semantic.instructions": {
+   "not_evaluated": 500
+  },
+  "semantic.comparison": {
+   "not_evaluated": 500
+  },
+  "semantic.creative": {
+   "not_evaluated": 500
+  },
+  "semantic.experiment": {
+   "not_evaluated": 500
+  },
+  "semantic.rationale": {
+   "not_evaluated": 500
+  },
+  "comparison.attribution": {
+   "not_evaluated": 61,
+   "pass": 35
+  },
+  "instruction.video_window": {
+   "not_evaluated": 19
+  },
+  "instruction.defer_if_pending": {
+   "pass": 1
+  },
+  "instruction.new_creative_brief": {
+   "not_evaluated": 3
+  }
+ },
+ "families": {
+  "allocation": {
+   "PASS": 326,
+   "WARN": 170,
+   "FAIL": 4
+  },
+  "objective:net_value": {
+   "PASS": 48,
+   "WARN": 4
+  },
+  "objective:cost_per_outcome": {
+   "PASS": 253,
+   "WARN": 161,
+   "FAIL": 4
+  },
+  "completed_comparison": {
+   "PASS": 30,
+   "WARN": 64,
+   "FAIL": 2
+  },
+  "min_evidence": {
+   "PASS": 37,
+   "WARN": 3
+  },
+  "peer_benchmark": {
+   "PASS": 38,
+   "WARN": 18,
+   "FAIL": 1
+  },
+  "test_cost": {
+   "WARN": 16,
+   "FAIL": 1
+  },
+  "test_deadline": {
+   "WARN": 4,
+   "PASS": 1
+  },
+  "objective:max_confirmed_outcomes": {
+   "PASS": 25,
+   "WARN": 5
+  },
+  "indivisible_blocks": {
+   "PASS": 19,
+   "WARN": 1
+  },
+  "test_proposal": {
+   "WARN": 50,
+   "PASS": 10,
+   "FAIL": 3
+  },
+  "conditional_test": {
+   "WARN": 10,
+   "PASS": 10
+  },
+  "creative_citation": {
+   "WARN": 47,
+   "FAIL": 3
+  },
+  "shared_cap": {
+   "WARN": 18
+  },
+  "text_booking_options": {
+   "PASS": 2
+  },
+  "extra_gate": {
+   "WARN": 2
+  }
+ },
+ "recovery_candidates": 4
+}

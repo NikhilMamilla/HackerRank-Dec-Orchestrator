@@ -1,0 +1,38 @@
+{
+ "case_331": {
+  "stages": [
+   "creative"
+  ],
+  "codes": [
+   "creative_citation_missing"
+  ],
+  "investigate_probable_semantic_defects": []
+ },
+ "case_409": {
+  "stages": [
+   "creative"
+  ],
+  "codes": [
+   "detail_not_observed"
+  ],
+  "investigate_probable_semantic_defects": []
+ },
+ "case_456": {
+  "stages": [
+   "creative"
+  ],
+  "codes": [
+   "detail_not_observed"
+  ],
+  "investigate_probable_semantic_defects": []
+ },
+ "case_490": {
+  "stages": [
+   "synthesis"
+  ],
+  "codes": [
+   "rationale_unallocated_contradicts"
+  ],
+  "investigate_probable_semantic_defects": []
+ }
+}
